@@ -10,7 +10,7 @@
     },
     "packageManager": {
       "name": "pnpm",
-      "version": "12.22.0",
+      "version": "12.23.0",
       "onFail": "warn"
     }
   },
@@ -39,18 +39,18 @@
     "test:e2e": "vitest run --project e2e"
   },
   "devDependencies": {
-    "@nuxt/devtools": "^4.2.0",
+    "@nuxt/devtools": "^4.2.2",
     "@nuxt/eslint": "^1.17.0",
     "@nuxt/eslint-config": "^1.17.0",
     "@nuxt/test-utils": "^4.4.0",
-    "@nuxthub/core": "^0.10.12",
-    "@types/node": "^26.6.6",
+    "@nuxthub/core": "^0.10.13",
+    "@types/node": "^26.6.11",
     "@vue/test-utils": "^2.6.0",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "happy-dom": "^21.0.4",
     "nuxt": "^4.7.0",
     "postcss-nesting": "^14.0.3",
     "typescript": "^5.9.3",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
