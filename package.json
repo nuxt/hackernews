@@ -5,12 +5,12 @@
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "^26.13.1",
+      "version": "^26.15.1",
       "onFail": "warn"
     },
     "packageManager": {
       "name": "pnpm",
-      "version": "12.23.0",
+      "version": "12.31.0",
       "onFail": "warn"
     }
   },
@@ -39,14 +39,14 @@
     "test:e2e": "vitest run --project e2e"
   },
   "devDependencies": {
-    "@nuxt/devtools": "^4.2.2",
+    "@nuxt/devtools": "^4.4.0",
     "@nuxt/eslint": "^1.17.0",
     "@nuxt/eslint-config": "^1.17.0",
-    "@nuxt/test-utils": "^4.4.0",
-    "@nuxthub/core": "^0.10.13",
-    "@types/node": "^26.6.11",
+    "@nuxt/test-utils": "^4.5.0",
+    "@nuxthub/core": "^0.10.17",
+    "@types/node": "^26.6.12",
     "@vue/test-utils": "^2.6.0",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "happy-dom": "^21.0.4",
     "nuxt": "^4.7.1",
     "postcss-nesting": "^14.0.3",
